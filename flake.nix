@@ -34,7 +34,7 @@
         {
           default = pkgs.mkShell {
             packages = with pkgs; [
-              dotnet-sdk_10
+              dotnet-sdk_11
               pkg-config
               ffmpeg
             ] ++ runtimeLibraries;
